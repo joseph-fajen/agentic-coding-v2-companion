@@ -1,0 +1,65 @@
+# Agentic Coding V2
+
+> Companion site for Cole Medin's Agentic Coding Course V2 — covers the system gap, the five primitives (rules, subagents, MCP/tools, skills, hooks), steering documents, four course phases from first system to scaling, and workflow patterns for agentic coding.
+
+## Getting Started
+
+- [Agentic Coding V2 home](https://joseph-fajen.github.io/agentic-coding-v2-companion/): What this site is, and where to start, with a reading order for V2 course students, developers who already use coding agents, V1 alumni, and non-developers
+- [Start here if you're not a developer](https://joseph-fajen.github.io/agentic-coding-v2-companion/start-here/): Who this is for, what you need, a first project step by step, what to skip, and when to bring in a developer
+
+## Concepts
+
+- [The System Gap](https://joseph-fajen.github.io/agentic-coding-v2-companion/concepts/system-gap/): The gap between having an AI coding tool and reliably getting good results from it
+- [The Two Loops](https://joseph-fajen.github.io/agentic-coding-v2-companion/concepts/two-loops/): The inner loop ships work; the outer loop improves the system that ships it
+- [Vibe Coding](https://joseph-fajen.github.io/agentic-coding-v2-companion/concepts/vibe-coding/): The anti-pattern the whole system is defined against — prompting loosely and shipping agent output without owning planning or validation
+
+## Primitives
+
+- [The five primitives](https://joseph-fajen.github.io/agentic-coding-v2-companion/primitives/overview/): The building blocks you compose to make your coding agent work your way
+- [Rules](https://joseph-fajen.github.io/agentic-coding-v2-companion/primitives/rules/): The highest-leverage file in your harness — your rules file steers the agent on every task
+- [Subagents](https://joseph-fajen.github.io/agentic-coding-v2-companion/primitives/subagents/): Delegate work to isolated agents with controlled context and structured reports
+- [MCP / tools](https://joseph-fajen.github.io/agentic-coding-v2-companion/primitives/mcp-tools/): How your agent reaches outside the codebase to operate on real systems
+- [Skills](https://joseph-fajen.github.io/agentic-coding-v2-companion/primitives/skills/): Reusable processes the agent loads on-demand — the primitive that ties the others together
+- [Hooks](https://joseph-fajen.github.io/agentic-coding-v2-companion/primitives/hooks/): Deterministic guarantees that fire automatically — the agent can't talk its way past them
+
+## Steering Documents
+
+- [Steering documents](https://joseph-fajen.github.io/agentic-coding-v2-companion/steering/overview/): direction.md and engineering.md — the reference docs that shape how your agent thinks
+- [direction.md](https://joseph-fajen.github.io/agentic-coding-v2-companion/steering/direction/): Explains what direction.md is for: defining what a project is, what it isn't, and where the boundaries lie so agents apply your product thinking consistently
+- [engineering.md](https://joseph-fajen.github.io/agentic-coding-v2-companion/steering/engineering/): How code gets judged here — conventions, review criteria, and what "done" means
+
+## Course Phases
+
+- [The four phases](https://joseph-fajen.github.io/agentic-coding-v2-companion/phases/overview/): The course arc — Use to Understand to Evolve to Scale
+- [Phase 1: create your first system](https://joseph-fajen.github.io/agentic-coding-v2-companion/phases/phase-1/): Install the mental models, stand up your AI Layer, and ship one real ticket end to end
+- [Phase 2: The primitives](https://joseph-fajen.github.io/agentic-coding-v2-companion/phases/phase-2/): The five building blocks every agentic system is made of — and how to shape each one to your work
+- [Phase 3: Improve & scale](https://joseph-fajen.github.io/agentic-coding-v2-companion/phases/phase-3/): Make your system compound — fix the system instead of the code, then scale what's become reliable
+- [Phase 4: Going further](https://joseph-fajen.github.io/agentic-coding-v2-companion/phases/phase-4/): Advanced and optional — deep dives for teams, orchestration, and AI-native codebases
+
+## Workflow
+
+- [Workflow primitives](https://joseph-fajen.github.io/agentic-coding-v2-companion/workflow/overview/): Check your system, trust the parts that work, and automate what you trust
+- [Greenfield planning](https://joseph-fajen.github.io/agentic-coding-v2-companion/workflow/greenfield-planning/): PRD and architecture before you write code
+- [Epic to tickets](https://joseph-fajen.github.io/agentic-coding-v2-companion/workflow/epic-to-tickets/): Research, ground, and slice work before you build
+- [Parallel coding with worktrees](https://joseph-fajen.github.io/agentic-coding-v2-companion/workflow/parallel-worktrees/): Run independent tickets in parallel using git worktrees
+- [Headless / SDK / CI](https://joseph-fajen.github.io/agentic-coding-v2-companion/workflow/headless-sdk-ci/): Five ways to run your workflow without you pressing go
+- [Archon](https://joseph-fajen.github.io/agentic-coding-v2-companion/workflow/archon/): The workflow engine that holds the loop and does nothing else
+- [Running this as a team](https://joseph-fajen.github.io/agentic-coding-v2-companion/workflow/teams/): Where the shared AI layer lives, who owns it, how it changes, and how every engineer gets the same standards and review
+
+## Coming from V1
+
+- [Coming from V1?](https://joseph-fajen.github.io/agentic-coding-v2-companion/v1-delta/overview/): What changed between V1 and V2 of the Agentic coding course
+- [Why V2: the case and the costs](https://joseph-fajen.github.io/agentic-coding-v2-companion/v1-delta/why-v2/): Why the V2 approach beats one large CLAUDE.md, what it costs you, and the signals that say it's time to switch
+- [What changed](https://joseph-fajen.github.io/agentic-coding-v2-companion/v1-delta/what-changed/): New concepts and structural reorganization in V2
+- [What still applies](https://joseph-fajen.github.io/agentic-coding-v2-companion/v1-delta/what-still-applies/): Core V1 concepts that remain central in V2
+- [Migration checklist](https://joseph-fajen.github.io/agentic-coding-v2-companion/v1-delta/migration-checklist/): What happens to each V1 artifact, and the steps to update your V1 system to V2, in one order
+
+## Reference
+
+- [Glossary](https://joseph-fajen.github.io/agentic-coding-v2-companion/glossary/): Key terms used throughout the Agentic Coding V2 course
+- [What it costs](https://joseph-fajen.github.io/agentic-coding-v2-companion/costs/): Plans, billing for each way of running the agent, what drives token spend, and what each practice asks of you
+
+## Documentation Sets
+
+- [Abridged documentation](https://joseph-fajen.github.io/agentic-coding-v2-companion/llms-small.txt): a compact version of the documentation for Agentic Coding V2, with non-essential content removed
+- [Complete documentation](https://joseph-fajen.github.io/agentic-coding-v2-companion/llms-full.txt): the full documentation for Agentic Coding V2
